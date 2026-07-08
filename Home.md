@@ -7,3 +7,4 @@
 | 29 | +11 | ただし、... 行列です。 | 削除 | $\Sigma^{\frac{1}{2}}$の定義が必要ないため削除する。 |
 | 145 | (6.12) | $\min$ | $\max$ | - |
 | 194 | +10 | $H_3 (\eta, b_t) = \frac{L \sigma^2 \eta^2}{b_t} = \frac{\sigma^2}{L b_t}$ | $H_3 (\eta, b_t) = \frac{L \sigma^2 \eta^2}{2 b_t} = \frac{\sigma^2}{2 L b_t}$ | - |
+| 194 | -9 | $H_3 (\eta, b_t) = \frac{\sigma^2}{L b_t}$ | $H_3 (\eta, b_t) = \frac{\sigma^2}{2 L b_t}$ | - |
