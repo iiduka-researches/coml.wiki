@@ -8,3 +8,4 @@
 | 145 | (6.12) | $\min$ | $\max$ | - |
 | 194 | +10 | $H_3 (\eta, b_t) = \frac{L \sigma^2 \eta^2}{b_t} = \frac{\sigma^2}{L b_t}$ | $H_3 (\eta, b_t) = \frac{L \sigma^2 \eta^2}{2 b_t} = \frac{\sigma^2}{2 L b_t}$ | - |
 | 194 | -9 | $H_3 (\eta, b_t) = \frac{\sigma^2}{L b_t}$ | $H_3 (\eta, b_t) = \frac{\sigma^2}{2 L b_t}$ | - |
+| 212 | -11 | 満たとき | 満たすとき | - |
